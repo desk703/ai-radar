@@ -5,7 +5,7 @@
 **一个人用 AI 能走多远？** 每个项目旁边都有一个可以动手试的小任务。
 
 [ADE](#ade-开发工作台) · [Harness](#agent-执行内核) · [工作流](#工作流与命令行) · [组织管理](#ai-组织管理) · [软件重做](#重做专业软件) · [创作工具](#创作工具)<br>
-[Agent 工具](#给-agent-用的工具) · [语言实验](#语言实验) · [上下文](#上下文与记忆) · [研究办公](#研究与办公) · [工作流引擎](#工作流引擎) · [评测追踪](#评测与追踪)
+[内容分发](#内容分发与运营) · [Agent 工具](#给-agent-用的工具) · [语言实验](#语言实验) · [上下文](#上下文与记忆) · [研究办公](#研究与办公) · [工作流引擎](#工作流引擎) · [评测追踪](#评测与追踪)
 
 ★ 由 Shields.io 自动更新，可能略有延迟。链接指向产品官网时显示为 —。
 
@@ -77,6 +77,16 @@
 | [OpenVids](https://github.com/bazodev/open-vids) | ![Stars](https://img.shields.io/github/stars/bazodev/open-vids?label=&style=flat-square&color=475569) | 把视频工程保存在本地文件里，人和 Agent 都能编辑。 | 交给 Agent 粗剪，自己在时间线上调整一个剪点。 |
 | [CosKit](https://github.com/DongSky/CosKit) | ![Stars](https://img.shields.io/github/stars/DongSky/CosKit?label=&style=flat-square&color=475569) | 基于 PhotoCraft 做人像修图，工程同时保存编辑和审核记录。 | 重新打开工程，对比同一次修图的两个分支。 |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ![Stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?label=&style=flat-square&color=475569) | 用节点图组织图像生成和编辑流程。 | 固定种子和模型，只更换放大节点。 |
+
+## 内容分发与运营
+
+| 项目 | ★ | 用来做什么 | 试一试 |
+| --- | ---: | --- | --- |
+| [AiToEarn](https://github.com/yikart/AiToEarn) | ![Stars](https://img.shields.io/github/stars/yikart/AiToEarn?label=&style=flat-square&color=475569) | 用 AI 生成社媒草稿并排期，中国站与国际站需分别授权。 | 用同一段演示起草小红书笔记和抖音文案，对比两版开头。 |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | ![Stars](https://img.shields.io/github/stars/gitroomhq/postiz-app?label=&style=flat-square&color=475569) | 可通过命令行把 YouTube 长视频切成带字幕的竖屏片段，生成分平台草稿。 | 拿自己录的教程试剪，逐段检查脱离原片后能否看懂。 |
+| [WeChatSync](https://github.com/wechatsync/Wechatsync) | ![Stars](https://img.shields.io/github/stars/wechatsync/Wechatsync?label=&style=flat-square&color=475569) | 通过浏览器扩展把一篇文章同步到多个平台的草稿箱，也支持 MCP。 | 把样稿同步到知乎和掘金草稿箱，对比图片和代码块的排版。 |
+| [social-auto-upload](https://github.com/dreammis/social-auto-upload) | ![Stars](https://img.shields.io/github/stars/dreammis/social-auto-upload?label=&style=flat-square&color=475569) | 给创作者和 Agent 提供跨平台上传视频和图文的命令行与技能。 | 同一段视频发出前，对比抖音和 B 站分别需要哪些参数。 |
+| [Mixpost](https://github.com/inovector/mixpost) | ![Stars](https://img.shields.io/github/stars/inovector/mixpost?label=&style=flat-square&color=475569) | 可自托管的社媒日历，统一安排多个账号的发帖时间。 | 为两个平台起草同一条更新说明，检查哪些字段可以分开改。 |
 
 ## 给 Agent 用的工具
 

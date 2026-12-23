@@ -5,7 +5,7 @@
 **How far can one person go with AI?** Each project comes with a small task you can try.
 
 [ADE](#agentic-development-environments) · [Harness](#agent-harnesses) · [Workflow](#workflow-and-cli) · [Teams](#agent-teams) · [Rebuilds](#software-rebuilt) · [Creative tools](#creative-tools)<br>
-[Agent tools](#tools-for-agents) · [Languages](#language-experiments) · [Memory](#context-and-memory) · [Research](#research-and-office-work) · [Workflow engines](#workflow-engines) · [Testing](#testing-and-traces)
+[Publishing](#social-publishing) · [Agent tools](#tools-for-agents) · [Languages](#language-experiments) · [Memory](#context-and-memory) · [Research](#research-and-office-work) · [Workflow engines](#workflow-engines) · [Testing](#testing-and-traces)
 
 ★ GitHub stars update automatically via Shields.io and may lag behind GitHub. A dash marks a product site.
 
@@ -77,6 +77,16 @@
 | [OpenVids](https://github.com/bazodev/open-vids) | ![Stars](https://img.shields.io/github/stars/bazodev/open-vids?label=&style=flat-square&color=475569) | Stores an editable video project in local files shared with agents. | Ask for a rough cut, then adjust one edit on the timeline yourself. |
 | [CosKit](https://github.com/DongSky/CosKit) | ![Stars](https://img.shields.io/github/stars/DongSky/CosKit?label=&style=flat-square&color=475569) | Builds portrait retouching on PhotoCraft and saves edits with their review history. | Reopen a project and compare two branches of the same retouch. |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ![Stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?label=&style=flat-square&color=475569) | Makes generation and editing pipelines visible as a graph. | Keep the seed and model fixed. Change only the upscaler. |
+
+## Social publishing
+
+| Project | ★ | What it does | Try this |
+| --- | ---: | --- | --- |
+| [AiToEarn](https://github.com/yikart/AiToEarn) | ![Stars](https://img.shields.io/github/stars/yikart/AiToEarn?label=&style=flat-square&color=475569) | Drafts and schedules social posts. Its China and international sites need separate authorization. | Draft a Xiaohongshu post and a Douyin caption for one demo. Compare the openings. |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | ![Stars](https://img.shields.io/github/stars/gitroomhq/postiz-app?label=&style=flat-square&color=475569) | Turns a long YouTube video into captioned vertical clips and per-channel drafts. | Clip a tutorial you own. Check whether each excerpt makes sense on its own. |
+| [WeChatSync](https://github.com/wechatsync/Wechatsync) | ![Stars](https://img.shields.io/github/stars/wechatsync/Wechatsync?label=&style=flat-square&color=475569) | Copies one article into drafts on several platforms via a browser extension with MCP support. | Send a sample article to Zhihu and Juejin drafts. Compare images and code blocks. |
+| [social-auto-upload](https://github.com/dreammis/social-auto-upload) | ![Stars](https://img.shields.io/github/stars/dreammis/social-auto-upload?label=&style=flat-square&color=475569) | Provides a CLI and agent skills for uploading video and image posts across platforms. | Compare the Douyin and Bilibili upload options for one video before sending it. |
+| [Mixpost](https://github.com/inovector/mixpost) | ![Stars](https://img.shields.io/github/stars/inovector/mixpost?label=&style=flat-square&color=475569) | A self-hosted calendar for scheduling posts across social accounts. | Draft a release note for two networks. Check which fields you can edit separately. |
 
 ## Tools for agents
 
