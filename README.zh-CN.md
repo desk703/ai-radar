@@ -42,7 +42,7 @@
 | [Backlog.md](https://github.com/MrLesk/Backlog.md) | ![Stars](https://img.shields.io/github/stars/MrLesk/Backlog.md?label=&style=flat-square&color=475569) | 用 Git 里的 Markdown 文件维护人和 Agent 共用的看板。 | 直接改文件中的验收条件，再去看板检查结果。 |
 | [Entire CLI](https://github.com/entireio/cli) | ![Stars](https://img.shields.io/github/stars/entireio/cli?label=&style=flat-square&color=475569) | 通过检查点把 Agent 会话和 Git 提交关联起来。 | 从一次提交找回当初选择这种修复方案的原因。 |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | ![Stars](https://img.shields.io/github/stars/Fission-AI/OpenSpec?label=&style=flat-square&color=475569) | 动手前先写清要改什么、会影响哪些行为。 | 改一个默认值，找出需要补测试的场景。 |
-| [Workspace Kit](https://github.com/desk703/workspace-kit) | ![Stars](https://img.shields.io/github/stars/desk703/workspace-kit?label=&style=flat-square&color=475569) | Desk 703 自研的 CLI，用本地 Markdown 任务卡交接工作。 | 新会话运行 `wk prime`，看看能否脱离聊天记录继续工作。 |
+| [Workspace Kit](https://github.com/desk703/workspace-kit) | ![Stars](https://img.shields.io/github/stars/desk703/workspace-kit?label=&style=flat-square&color=475569) | Desk 703 自研的 CLI，用本地 Markdown 任务卡交接工作。 | 新会话运行 `wk`，看看能否脱离聊天记录继续工作。 |
 
 ## AI 组织管理
 
