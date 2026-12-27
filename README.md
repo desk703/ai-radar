@@ -42,7 +42,7 @@
 | [Backlog.md](https://github.com/MrLesk/Backlog.md) | ![Stars](https://img.shields.io/github/stars/MrLesk/Backlog.md?label=&style=flat-square&color=475569) | Turns Markdown files in Git into a shared task board. | Edit acceptance criteria in a file and reopen the board. |
 | [Entire CLI](https://github.com/entireio/cli) | ![Stars](https://img.shields.io/github/stars/entireio/cli?label=&style=flat-square&color=475569) | Connects agent sessions to Git commits through checkpoints. | Start with a commit and recover why the agent chose that fix. |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | ![Stars](https://img.shields.io/github/stars/Fission-AI/OpenSpec?label=&style=flat-square&color=475569) | Records a proposed change and the behavior it affects. | Change a default value. Check which scenarios need new tests. |
-| [Workspace Kit](https://github.com/desk703/workspace-kit) | ![Stars](https://img.shields.io/github/stars/desk703/workspace-kit?label=&style=flat-square&color=475569) | Desk 703’s CLI for handing off tasks in local Markdown files. | Run `wk prime` in a new session. Can you resume without the chat? |
+| [Workspace Kit](https://github.com/desk703/workspace-kit) | ![Stars](https://img.shields.io/github/stars/desk703/workspace-kit?label=&style=flat-square&color=475569) | Desk 703’s CLI for handing off tasks in local Markdown files. | Run `wk` in a new session. Can you resume without the chat? |
 
 ## Agent teams
 
